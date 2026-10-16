@@ -2,7 +2,7 @@
 
 - 👀 **Interests:** Programming, App & Web Development, Ethical Hacking, Robotics  
 - 📫 **How to reach me:** [abineethan.is-a.dev](https://abineethan.is-a.dev) | info@abineethan.is-a.dev  
-- ⚡ **Fun Fact:** I’m only 17!  
+- ⚡ **Fun Fact:** I’m only 18!  
 - 💛 **Support me:** [Buy me a Coffee](https://buymeacoffee.com/abineethan)
 
 ---
